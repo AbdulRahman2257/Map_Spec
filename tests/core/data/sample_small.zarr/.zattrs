@@ -1,0 +1,9 @@
+{
+    "end_voltage_x": 1.0,
+    "end_voltage_y": 1.0,
+    "measurement_name": "test_measurement",
+    "start_voltage_x": -1.0,
+    "start_voltage_y": -1.0,
+    "step_x": 0.5,
+    "step_y": 0.5
+}
